@@ -35,3 +35,17 @@ Incluye:
 
 Nota:
 El avance oficial es "Validada Calidad". Supervisores pueden declarar "Ejecutada", lo que genera aviso para Vicente.
+
+
+CLAVES BETA
+Paul González: JT227
+Cristóbal: AO227
+Gonzalo Riquelme: GT227
+Vicente Bizama: VC227
+Nicole Jaques: NS227
+José Labraña: JS227
+Paulina Cruces: PS227
+Constanza Reyes: CR227
+
+MODO PRUEBA
+En el perfil de Paul existe un botón secreto de Modo Prueba para habilitar/deshabilitar el ingreso sin claves y cambiar rápido de usuario durante pruebas.
